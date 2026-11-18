@@ -9,8 +9,6 @@ void main ()
 
       printf("enter the values for B matrix");
       for (i=0;i<2;i++)
-      for(j=0;j<2;j++)
-      scanf("%d",&B[i][j]);
 
       for(i=0;i<2;i++)
       {
